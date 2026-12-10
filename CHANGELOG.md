@@ -7,6 +7,49 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Files On-Demand in File Explorer (Windows)**
+  ([GitHub Discussion #106](https://github.com/BRF-Tech/filex/discussions/106);
+  tasks #431, #432, #433). One storage of an account becomes a folder of the
+  filex folder that File Explorer shows the way it shows OneDrive: every file
+  and folder on the server is listed with its size and date, and nothing is
+  downloaded until something opens it. Explorer's *Always keep on this device*
+  and *Free up space* work, and so does Windows freeing space by itself
+  (Storage Sense) for files that are on the server and not kept. A change made
+  in the folder goes to the server (a move is a move, a delete goes to the
+  trash), a change on the server appears in the listings, and a folder whose
+  share is taken away disappears. *Pause* stops uploads and server changes,
+  while a file you open still downloads and *Free up space* still frees it.
+  The desktop app turns it on under *App settings → Synced folders → Show in
+  File Explorer…*. Removing it, or uninstalling the copy that showed it,
+  keeps the files you opened as ordinary files. From a terminal it is a
+  preview behind `FILEX_ONDEMAND=1`: `filex sync add --on-demand`, hosted by
+  `filex sync run`, with `filex sync on-demand status|unregister`. Each call
+  filex makes to the Windows Cloud Files API has a time limit, so a request
+  Windows never answers ends with an error instead of hanging. Checked on
+  x64 and arm64 Windows runners, end to end, from `filex serve` to File
+  Explorer.
+  [DESKTOP.md](docs/DESKTOP.md#files-on-demand-in-file-explorer-windows),
+  [SYNC.md](docs/SYNC.md#files-on-demand-windows).
+
+### Fixed
+
+- **A rooted S3 key's pill is no longer cut beside a long scope** (task
+  #463). Under **Connections → S3 → Access keys** the scope and its
+  **rooted** pill shrank at one rate, so a scope longer than its column cut
+  both - "Media/projects/20... roo..." - in any typeface; the v0.67.0 tag's
+  screenshot run on GitHub found it with the shipped example
+  `ratings → Media/apps/rating`, set in a wider sans-serif than the published
+  pictures. The scope's words now give way first and end in "...", the whole
+  scope on hover, and the pill keeps its word, as a name beside its lock chip
+  does in the file list.
+- **The API keys row under Connections is as wide as it was before 0.67**
+  (task #444). Its label box and **Create API key** button borrow the S3
+  key form's grid, and 0.67's sixth column for the virtual bucket narrowed
+  them by a quarter (the box from about 640 to 490 px at 1440 px). The S3
+  form's sixth column is its own now.
+
 ## [0.67.0] - 2026-12-09
 
 ### Added

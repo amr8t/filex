@@ -328,10 +328,14 @@ New here? Start with [Installation](INSTALLATION.md), then add a storage
   relies on [its strict confinement instead](DESKTOP.md#the-snap-and-the-sandbox),
   and is built on `core24` since 0.55);
   [updates](DESKTOP.md#updates), each release first installed over the previous
-  one on Windows and Ubuntu, x64 and arm64 (0.55)
+  one on Windows and Ubuntu, x64 and arm64 (0.55);
+  [Files On-Demand in File Explorer](DESKTOP.md#files-on-demand-in-file-explorer-windows)
+  on Windows: every file listed, downloaded when it is opened (0.68)
 - [Folder sync](SYNC.md) - how a folder on your PC is kept in step with the server;
   [the engine's event stream](SYNC.md#the-event-stream---json) a program (the desktop
-  app) reads instead of its lines, and [`filex sync window`](SYNC.md#filex-sync-window)
+  app) reads instead of its lines, [`filex sync window`](SYNC.md#filex-sync-window),
+  and [Files On-Demand](SYNC.md#files-on-demand-windows) from the command line
+  (Windows: placeholders in File Explorer, what stays when a folder leaves it; 0.68)
 - [Uploaders](UPLOADERS.md) - a key for one program - ShareX (a one-file
   `.sxcu` made for you, or a template for any filex server), curl, a phone
   shortcut, a script - that puts files into one folder and answers each with a

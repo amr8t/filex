@@ -257,6 +257,13 @@ the web UI and the embeds render, not a separate half-copy. Install it from
   everything else stays online-only, and every row says which it is (✓ ◐ ⟳ ☁). "Keep online only" hands the
   local copy back to the Trash, or leaves it
   ([docs/DESKTOP.md](DESKTOP.md#keeping-folders-on-this-computer)).
+- **Files On-Demand in File Explorer (Windows)** - one switch shows a storage in File
+  Explorer the way OneDrive does: every file listed with its size and date, downloaded
+  when something opens it, *Always keep on this device* and *Free up space* in the
+  right-click menu, and what you change there sent to the server. Pause stops the
+  background work, not a file you open; taking the folder out keeps what was downloaded
+  ([docs/DESKTOP.md](DESKTOP.md#files-on-demand-in-file-explorer-windows),
+  [the command line](SYNC.md#files-on-demand-windows)).
 - **Folder sync** - pair a local folder with a server folder and they stay in step both
   ways while the app sits in the tray, **live**: a save in the browser is on disk in about
   a second and a local save on the server just as fast (the engine follows the server's

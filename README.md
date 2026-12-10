@@ -640,6 +640,9 @@ Every feature for people and access in full: [docs/FEATURES.md → People and ac
   accounts or tenants side by side.
 - Right-click a folder → **Keep on this computer** and it stays in step with the server in
   both directions, in about a second. Everything else stays online-only in the window.
+- On Windows, **Files On-Demand**: a storage shows in File Explorer with every file listed and
+  none downloaded until you open it; *Always keep on this device* and *Free up space* work as
+  they do for OneDrive ([how](docs/DESKTOP.md#files-on-demand-in-file-explorer-windows)).
 - It signs in through your browser, so SSO and MFA behave as they do on the web, and it opens
   Office documents from your own disk in the editor your server runs - and any kind of file an
   app on one of your servers opens.
@@ -1048,9 +1051,10 @@ be coming from (File Browser among them):
 - **An Android or iOS app.** On a phone filex is the web app, which offers itself to be
   installed like one ([On a phone or a tablet](docs/DESKTOP.md#on-a-phone-or-a-tablet-the-web-app))
   but needs a connection to show files; with it closed, notifications arrive as Web Push once you turn them on for the device.
-- **Placeholder files in Finder or Explorer.** The desktop app copies the folders you keep on
-  the computer, and everything else stays online in its own window
-  ([docs/DESKTOP.md](docs/DESKTOP.md#keeping-folders-on-this-computer)).
+- **Placeholder files in Finder.** On macOS (and Linux) the desktop app copies the folders you
+  keep on the computer, and everything else stays online in its own window
+  ([docs/DESKTOP.md](docs/DESKTOP.md#keeping-folders-on-this-computer)); File Explorer on
+  Windows has them ([Files On-Demand](docs/DESKTOP.md#files-on-demand-in-file-explorer-windows)).
 - **An office editor built into the binary.** Office documents are edited - alone or
   together - by the office editor app you install
   ([`filex-office-editor`](https://github.com/BRF-Tech/filex-office-editor), ONLYOFFICE's
